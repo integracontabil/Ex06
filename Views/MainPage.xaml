@@ -1,0 +1,22 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:Ex06.ViewModels"
+             x:Class="Ex06.Views.MainPage">
+
+       <VerticalStackLayout
+              Padding="30,0"
+              Spacing="25">
+
+              <Entry Placeholder="Digite seu Nome"
+                     Text="{Binding TextoDigitado, Mode=TwoWay}"/>
+
+              <Button Text="Salvar Nome"
+                      Command="{Binding SalvarCommand}"/>
+
+              <Label Text="{Binding TextoDigitado}"
+                     FontSize="18"
+                     HorizontalOptions="Center"/>
+
+       </VerticalStackLayout>
+
+</ContentPage>
